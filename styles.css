@@ -11,8 +11,7 @@ body{
 	background-image:url(new.png);
 	background-repeat: no-repeat;
 	background-attachment: fixed;
-	backgroud-height:250;
-	backgroun-width:200:
+	backgroun-image-width:200px:
 }
 .iframe {
 	height:858px;
