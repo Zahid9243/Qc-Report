@@ -11,6 +11,8 @@ body{
 	background-image:url(neo.png);
 	background-repeat: no-repeat;
 	background-attachment: fixed;
+	backgroud-height:250;
+	backgroun-width:200:
 }
 .iframe {
 	height:858px;
